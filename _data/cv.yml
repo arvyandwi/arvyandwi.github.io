@@ -145,14 +145,10 @@ cv:
     #     summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
 
     Skills:
-      - name: Hard Skills
+      - name: Technical Skills
         # level: Master
         icon: fa-solid fa-hashtag
         keywords: "Data Analysis, Microsoft Power BI, SQL, Data Visualization, Business Intelligence (BI), Microsoft Excel, Python, Pandas, Airflow, Docker, Data Cleaning, Data Transformation"
-
-      - name: Soft Skills
-        icon: fa-solid fa-hashtag
-        keywords: "Problem-Solving, Analytical Thinking, Time Management"
 
     Languages:
       - name: Bahasa Indonesia
@@ -162,9 +158,15 @@ cv:
         summary: "Fluent"
 
     Interests:
-      - name: Physics
+      - name: Data & Analytics
         icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+        keywords: "SQL, Data Analytics, Data Visualization, Data Pipeline, Data Cleaning, Data Transformation"
+      - name: Programming
+        icon: fa-solid fa-tag
+        keywords: "Python, Javascript"
+      - name: Personal Interests
+        icon: fa-solid fa-tag
+        keywords: "History, Reading"
 
     Certificates:
       - name: Machine Learning
