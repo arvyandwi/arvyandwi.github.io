@@ -16,8 +16,8 @@ cv:
 
   address:
     street: Jl. Komplek Kejaksaan Agung D14
-    city: South Jakarta
-    region: Jakarta Special Region
+    city: Jakarta Selatan
+    region: DKI Jakarta
     postalCode: "12520"
     countryCode: ID
 
@@ -28,9 +28,9 @@ cv:
         url: https://binus.ac.id/
         area: Computer Science
         studyType: "Bachelor's Degree"
-        # start_date: 2015
-        # end_date: 2019
-        score: "3.24/4.00"
+        start_date: 2015
+        end_date: 2019
+        score: ""
         # courses: "Theory of Relativity"
         highlights:
           - Database Systems
@@ -54,53 +54,54 @@ cv:
       #     - Description 2.
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: Kompas Gramedia
+        position: Business Intelligence (BI) Analyst
+        location: Jakarta, Indonesia
+        start_date: Jul 2026
+        end_date: Present
+        summary: Responsible for analyzing business and financial data to generate actionable insights, support business performance evaluation, and enable data-driven decision-making.
         highlights:
-          - Relativity
-          - Description 2.
+          - Analyze monthly and yearly Income Statement data to evaluate financial performance, including revenue, operational expenses, and profitability across different business dimensions.
+          - Develop interactive dashboards and data visualizations using Microsoft Power BI, enabling stakeholders to monitor financial performance, identify trends, and track key business metrics.
+          - Translate complex datasets into meaningful business insights and actionable recommendations to support management in strategic decision-making.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
+      # - company: California Institute of Technology
+      #   position: Visiting Professor
+      #   location: Pasadena, California, US
+      #   start_date: 1933
+      #   end_date: 1933
+      #   highlights:
+      #     - Description 1.
+      #     - Description 2.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
+      # - company: Kaiser Wilhelm Institute for Physics
+      #   position: Director
+      #   location: Berlin, Germany
+      #   start_date: 1917
+      #   end_date: 1933
 
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
+      # - company: Karl-Ferdinand University
+      #   position: Professor of Theoretical Physics
+      #   location: Prague, Czechoslovakia
+      #   start_date: 1911
+      #   end_date: 1917
 
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
+      # - company: University of Zurich
+      #   position: Associate Professor of Theoretical Physics
+      #   location: Zurich, Switzerland
+      #   start_date: 1909
+      #   end_date: 1911
 
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+    # Volunteer:
+    #   - company: People's Climate March
+    #     position: Lead Organizer
+    #     location: Zurich, Switzerland
+    #     start_date: 2014-04-01
+    #     end_date: 2015-07-01
+    #     summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+    #     highlights:
+    #       - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
+    #       - "Men of the year 2014 by Time magazine"
 
     Awards:
       - title: Nobel Prize in Physics
