@@ -15,11 +15,11 @@ cv:
       username: example
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    street: Jl. Komplek Kejaksaan Agung D14
+    city: South Jakarta
+    region: Jakarta Special Region
+    postalCode: "12520"
+    countryCode: ID
 
   sections:
     Education:
@@ -27,14 +27,21 @@ cv:
         location: Jakarta, Indonesia
         url: https://binus.ac.id/
         area: Computer Science
-        studyType: "Bachelor's"
-        start_date: 2015
-        end_date: 2019
-        score: ""
-        courses: "Theory of Relativity"
+        studyType: "Bachelor's Degree"
+        # start_date: 2015
+        # end_date: 2019
+        score: "3.24/4.00"
+        # courses: "Theory of Relativity"
         highlights:
-          - Description 1.
-          - Description 2.
+          - Database Systems
+          - Data Structure and Algorithms
+          - Object-Oriented Programming
+          - Programming Language Concepts
+          - Software Engineering
+          - Web Programming
+          - Discrete Mathematics
+          - Linear Algebra
+          - Human-Computer Interaction
 
       # - institution: Eidgenössische Technische Hochschule
       #   location: Zurich, Switzerland
