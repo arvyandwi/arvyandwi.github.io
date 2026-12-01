@@ -1,6 +1,10 @@
 # this file contains the social media links and usernames of the author
 # the socials will be displayed in the order they are defined here
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+custom_social: # can be any name here other than the ones already defined in the jekyll-socials plugin
+  logo: fa-brands fa-behance"
+  title: Behance
+  url: https://www.behance.net/arvyandwi19
 cv_pdf: /assets/pdf/my_cv.pdf # path to your CV PDF file
 email: arvyandwi19@gmail.com # your email address
 github_username: arvyandwi # your GitHub username
