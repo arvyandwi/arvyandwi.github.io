@@ -1,6 +1,7 @@
 ---
 layout: book-review
-title: A Midsummer's Equation - Rumus Kebenaran Musim Panas \(Manatsu no Hoteishiki)
+title: > 
+    A Midsummer's Equation - Rumus Kebenaran Musim Panas (Manatsu no Hoteishiki)
 author: Keigo Higashino
 cover: assets/img/book_covers/a_midsummers_equation.jpg
 olid: OL62085460M # use Open Library ID to fetch cover (if no `cover` is provided)
