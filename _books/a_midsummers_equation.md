@@ -1,6 +1,6 @@
 ---
 layout: book-review
-title: > 
+title: | 
     A Midsummer's Equation - Rumus Kebenaran Musim Panas (Manatsu no Hoteishiki)
 author: Keigo Higashino
 cover: assets/img/book_covers/a_midsummers_equation.jpg
