@@ -12,7 +12,7 @@ started:
 finished:
 released: 2011
 stars: 
-status: Interested
+status: Reading
 ---
 
 Dalam kunjungannya ke Harigaura untuk menghadiri diskusi rencana proyek penggalian sumber daya bawah laut, Profesor Yukawa Manabu menyaksikan panasnya perdebatan di antara warga lokal. Sementara sebagian pihak mendukung rencana itu demi menghidupkan kembali perekonomian, pihak lain mati-matian menentang karena ingin menjaga kelestarian alam.
