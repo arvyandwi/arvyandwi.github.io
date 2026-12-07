@@ -34,7 +34,7 @@ The goal wasn't just to make an API request and save its response. I wanted to u
 
 For this project, I used the <a href="https://open-meteo.com/en/docs/geocoding-api">Open-Meteo Geocoding API</a>.
 
-<swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true">
+<swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true" style="width: 100%; height: auto;">
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_2.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_3.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
   <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_4.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
