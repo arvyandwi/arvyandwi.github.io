@@ -37,7 +37,39 @@
     <span class="nf">print</span><span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">[EXTRACT] Successfully fetched </span><span class="si">{</span><span class="nf">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span><span class="si">}</span><span class="s"> records.</span><span class="sh">"</span><span class="p">)</span>
 
     <span class="k">return</span> <span class="n">df</span>
-</code></pre></div></div> <p>I used Python’s requests library to send an <strong>HTTP GET request</strong>, passing the location <code class="language-plaintext highlighter-rouge">name</code> as an API parameter.</p> <p>After receiving the response, I checked whether the request was successful using <code class="language-plaintext highlighter-rouge">raise_for_status()</code>. The JSON response was then converted into a Pandas DataFrame.</p> <p>This allowed me to work with the API response in a tabular format instead of manually processing individual JSON objects.</p> <h3 id="transform--cleaning-and-preparing-the-data">Transform — Cleaning and Preparing the Data</h3> <p>Raw API responses aren’t always ready to be inserted directly into a database.</p> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">transform_data</span><span class="p">(</span><span class="n">df</span><span class="p">):</span>
+</code></pre></div></div> <p>I used Python’s requests library to send an <strong>HTTP GET request</strong>, passing the location <code class="language-plaintext highlighter-rouge">name</code> as an API parameter.</p> <p>After receiving the response, I checked whether the request was successful using <code class="language-plaintext highlighter-rouge">raise_for_status()</code>. The JSON response was then converted into a Pandas DataFrame.</p> <p>This allowed me to work with the API response in a tabular format instead of manually processing individual JSON objects.</p> <h3 id="transform--cleaning-and-preparing-the-data">Transform — Cleaning and Preparing the Data</h3> <p>Raw API responses aren’t always ready to be inserted directly into a database.</p> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Columns that will be stored in Database
+</span><span class="n">COLUMNS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="sh">"</span><span class="s">id</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">name</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">latitude</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">longitude</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">elevation</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">feature_code</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">country_code</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">admin1_id</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">timezone</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">population</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">postcodes</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">country_id</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">country</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">admin1</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">created_at</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">updated_at</span><span class="sh">"</span>
+<span class="p">]</span>
+</code></pre></div></div> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Columns that should contain numeric, float, double values
+</span><span class="n">NUMERIC_COLUMNS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="sh">"</span><span class="s">latitude</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">longitude</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">elevation</span><span class="sh">"</span>
+<span class="p">]</span>
+</code></pre></div></div> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Columns that should contain integer values
+</span><span class="n">INTEGER_COLUMNS</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="sh">"</span><span class="s">id</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">admin1_id</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">population</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">country_id</span><span class="sh">"</span>
+<span class="p">]</span>
+</code></pre></div></div> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">transform_data</span><span class="p">(</span><span class="n">df</span><span class="p">):</span>
 
     <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="se">\n</span><span class="s">[TRANSFORM] Cleaning location data...</span><span class="sh">"</span><span class="p">)</span>
 
@@ -222,7 +254,17 @@
     <span class="n">conn</span><span class="p">.</span><span class="nf">commit</span><span class="p">()</span>
 
     <span class="nf">print</span><span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">[LOAD] Successfully loaded </span><span class="si">{</span><span class="nf">len</span><span class="p">(</span><span class="n">records</span><span class="p">)</span><span class="si">}</span><span class="s"> records.</span><span class="sh">"</span><span class="p">)</span>
-</code></pre></div></div> <p>One interesting part of this implementation was handling the <code class="language-plaintext highlighter-rouge">postcodes</code> field.</p> <p>Since the API returns postal codes as an array, I used PostgreSQL’s <code class="language-plaintext highlighter-rouge">JSONB</code> data type to preserve the structure instead of converting it into a plain text value.</p> <p>For inserting records, I used <code class="language-plaintext highlighter-rouge">execute_values()</code> from <code class="language-plaintext highlighter-rouge">psycopg2.extras</code>. This allowed me to insert multiple records in a single operation rather than executing an individual <code class="language-plaintext highlighter-rouge">INSERT</code> statement for every row.</p> <p>I also implemented an <code class="language-plaintext highlighter-rouge">UPSERT</code> mechanism using <code class="language-plaintext highlighter-rouge">ON CONFLICT (id) DO UPDATE</code>.</p> <p>This means that:</p> <ul> <li>If a location ID doesn’t exist in the table, a new record is inserted.</li> <li>If the location ID already exists, the existing record is updated.</li> </ul> <p>This approach helps prevent duplicate records when the pipeline is executed multiple times.</p> <h2 id="3-putting-everything-together">3. Putting Everything Together</h2> <p>After implementing each stage, I combined the functions into a single <code class="language-plaintext highlighter-rouge">main()</code> function.</p> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">main</span><span class="p">():</span>
+</code></pre></div></div> <p>One interesting part of this implementation was handling the <code class="language-plaintext highlighter-rouge">postcodes</code> field.</p> <p>Since the API returns postal codes as an array, I used PostgreSQL’s <code class="language-plaintext highlighter-rouge">JSONB</code> data type to preserve the structure instead of converting it into a plain text value.</p> <p>For inserting records, I used <code class="language-plaintext highlighter-rouge">execute_values()</code> from <code class="language-plaintext highlighter-rouge">psycopg2.extras</code>. This allowed me to insert multiple records in a single operation rather than executing an individual <code class="language-plaintext highlighter-rouge">INSERT</code> statement for every row.</p> <p>I also implemented an <code class="language-plaintext highlighter-rouge">UPSERT</code> mechanism using <code class="language-plaintext highlighter-rouge">ON CONFLICT (id) DO UPDATE</code>.</p> <p>This means that:</p> <ul> <li>If a location ID doesn’t exist in the table, a new record is inserted.</li> <li>If the location ID already exists, the existing record is updated.</li> </ul> <p>This approach helps prevent duplicate records when the pipeline is executed multiple times.</p> <h2 id="3-putting-everything-together">3. Putting Everything Together</h2> <p>After implementing each stage, I combined the functions into a single <code class="language-plaintext highlighter-rouge">main()</code> function.</p> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="c1"># Database configuration
+</span><span class="n">DB_CONFIG</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="sh">"</span><span class="s">host</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">host.docker.internal</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">port</span><span class="sh">"</span><span class="p">:</span> <span class="mi">5433</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">database</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">open_meteo</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">user</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">airflow</span><span class="sh">"</span><span class="p">,</span>
+    <span class="sh">"</span><span class="s">password</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">airflow</span><span class="sh">"</span>
+<span class="p">}</span>
+
+<span class="n">TABLE_NAME</span> <span class="o">=</span> <span class="sh">"</span><span class="s">dim_location</span><span class="sh">"</span>
+</code></pre></div></div> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">main</span><span class="p">():</span>
 
     <span class="n">conn</span> <span class="o">=</span> <span class="bp">None</span>
 
