@@ -289,6 +289,9 @@ I created a table called `dim_location` using `CREATE TABLE IF NOT EXISTS`. This
 
 The table stores location information such as coordinates, country details, timezone, population, and timestamps.
 
+```python
+TABLE_NAME = "dim_location"
+```
 
 ```python
 def load_data(conn, df):
@@ -401,8 +404,6 @@ DB_CONFIG = {
     "user": "airflow",
     "password": "airflow"
 }
-
-TABLE_NAME = "dim_location"
 ```
 
 ```python
