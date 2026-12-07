@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Extact, Transform, and Load with Python and Open-Meteo API
+title: Extract, Transform, and Load with Python and Open-Meteo API
 date: 2026-12-07 11:00:00 +0700
 description: From extracting location data to storing clean and structured records in PostgreSQL
 tags: [ETL, Python, API, Database, PostgreSQL]
