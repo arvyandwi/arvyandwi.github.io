@@ -6,8 +6,6 @@ description: From extracting location data to storing clean and structured recor
 tags: [ETL, Python, API, Database, PostgreSQL]
 categories: [Data Engineer]
 giscus_comments: true
-images:
-  slider: true
 toc:
   sidebar: left
 ---
