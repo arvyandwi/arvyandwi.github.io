@@ -174,7 +174,8 @@
     <span class="n">conn</span><span class="p">.</span><span class="nf">commit</span><span class="p">()</span>
 
     <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="s">[LOAD] Table is ready.</span><span class="sh">"</span><span class="p">)</span>
-</code></pre></div></div> <p>I created a table called <code class="language-plaintext highlighter-rouge">dim_location</code> using <code class="language-plaintext highlighter-rouge">CREATE TABLE IF NOT EXISTS</code>. This ensured that the table was created when it didn’t exist, without unnecessarily recreating an existing table.</p> <p>The table stores location information such as coordinates, country details, timezone, population, and timestamps.</p> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">load_data</span><span class="p">(</span><span class="n">conn</span><span class="p">,</span> <span class="n">df</span><span class="p">):</span>
+</code></pre></div></div> <p>I created a table called <code class="language-plaintext highlighter-rouge">dim_location</code> using <code class="language-plaintext highlighter-rouge">CREATE TABLE IF NOT EXISTS</code>. This ensured that the table was created when it didn’t exist, without unnecessarily recreating an existing table.</p> <p>The table stores location information such as coordinates, country details, timezone, population, and timestamps.</p> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">TABLE_NAME</span> <span class="o">=</span> <span class="sh">"</span><span class="s">dim_location</span><span class="sh">"</span>
+</code></pre></div></div> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">load_data</span><span class="p">(</span><span class="n">conn</span><span class="p">,</span> <span class="n">df</span><span class="p">):</span>
 
     <span class="nf">print</span><span class="p">(</span><span class="sh">"</span><span class="se">\n</span><span class="s">[LOAD] Preparing records for PostgreSQL...</span><span class="sh">"</span><span class="p">)</span>
 
@@ -262,8 +263,6 @@
     <span class="sh">"</span><span class="s">user</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">airflow</span><span class="sh">"</span><span class="p">,</span>
     <span class="sh">"</span><span class="s">password</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">airflow</span><span class="sh">"</span>
 <span class="p">}</span>
-
-<span class="n">TABLE_NAME</span> <span class="o">=</span> <span class="sh">"</span><span class="s">dim_location</span><span class="sh">"</span>
 </code></pre></div></div> <div class="language-python highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="k">def</span> <span class="nf">main</span><span class="p">():</span>
 
     <span class="n">conn</span> <span class="o">=</span> <span class="bp">None</span>
