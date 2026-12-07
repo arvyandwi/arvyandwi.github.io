@@ -116,6 +116,47 @@ This allowed me to work with the API response in a tabular format instead of man
 Raw API responses aren't always ready to be inserted directly into a database.
 
 ```python
+# Columns that will be stored in Database
+COLUMNS = [
+    "id",
+    "name",
+    "latitude",
+    "longitude",
+    "elevation",
+    "feature_code",
+    "country_code",
+    "admin1_id",
+    "timezone",
+    "population",
+    "postcodes",
+    "country_id",
+    "country",
+    "admin1",
+    "created_at",
+    "updated_at"
+]
+```
+
+```python
+# Columns that should contain numeric, float, double values
+NUMERIC_COLUMNS = [
+    "latitude",
+    "longitude",
+    "elevation"
+]
+```
+
+```python
+# Columns that should contain integer values
+INTEGER_COLUMNS = [
+    "id",
+    "admin1_id",
+    "population",
+    "country_id"
+]
+```
+
+```python
 def transform_data(df):
 
     print("\n[TRANSFORM] Cleaning location data...")
@@ -350,6 +391,19 @@ This approach helps prevent duplicate records when the pipeline is executed mult
 ## 3. Putting Everything Together
 
 After implementing each stage, I combined the functions into a single `main()` function.
+
+```python
+# Database configuration
+DB_CONFIG = {
+    "host": "host.docker.internal",
+    "port": 5433,
+    "database": "open_meteo",
+    "user": "airflow",
+    "password": "airflow"
+}
+
+TABLE_NAME = "dim_location"
+```
 
 ```python
 def main():
