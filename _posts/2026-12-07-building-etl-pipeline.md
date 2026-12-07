@@ -1,10 +1,10 @@
 ---
 layout: post
 title: Building an ETL Pipeline with Python and Open-Meteo API
-date: 2026-12-07 11:00:00-0400
+date: 2026-12-07 11:00:00 +0700
 description: From extracting location data to storing clean and structured records in PostgreSQL
-tags: Data-Engineer ETL Python API Database PostgreSQL
-categories: sample-posts
+tags: [Data-Engineer, ETL, Python, API, Database, PostgreSQL]
+categories: [Data-Engineer]
 giscus_comments: true
 toc:
   sidebar: left
