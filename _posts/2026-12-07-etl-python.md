@@ -103,6 +103,15 @@ The response came in JSON format, which made it straightforward to process using
 
 I divided the pipeline into three main stages: ***Extract***, ***Transform***, and ***Load***.
 
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    The corresponding flow should be as Extract the data from <a href="https://open-meteo.com/en/docs/geocoding-api">Open-Meteo API</a> with Python Requests → Transform using Pandas → Load the data to PostgreSQL.
+</div>
+
 Each stage has its own responsibility, making the overall process easier to understand, maintain, and troubleshoot.
 
 ### Extract — Getting Data from the API
