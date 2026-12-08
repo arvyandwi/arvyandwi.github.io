@@ -37,10 +37,9 @@ For this project, I used the <a href="https://open-meteo.com/en/docs/geocoding-a
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_1.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_2.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_3.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_4.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
 </swiper-container>
 
-The Expected JSON output should look like:
+The expected JSON output should look like:
 ```json
 {
     "results": [
@@ -510,10 +509,10 @@ The pipeline was successfully executed, and the API returned 10 location records
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/etl_pipeline/img_5.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/etl_pipeline/img_4.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/etl_pipeline/img_5.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 
