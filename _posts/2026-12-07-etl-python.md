@@ -105,7 +105,7 @@ I divided the pipeline into three main stages: ***Extract***, ***Transform***, a
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" zoomable = true %}
     </div>
 </div>
 <div class="caption">
