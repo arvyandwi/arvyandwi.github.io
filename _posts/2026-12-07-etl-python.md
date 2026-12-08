@@ -15,7 +15,7 @@ From extracting location data to storing clean and structured records in Postgre
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_1.png" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_0.jpg" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
@@ -34,10 +34,11 @@ The goal wasn't just to make an API request and save its response. I wanted to u
 For this project, I used the <a href="https://open-meteo.com/en/docs/geocoding-api">Open-Meteo Geocoding API</a>.
 
 <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true">
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_2.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_3.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_4.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_5.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_1.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_2.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_3.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_4.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
+    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_5.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
 </swiper-container>
 
 The API allows users to search for geographical locations using a location `name`. It returns information such as:
@@ -473,10 +474,14 @@ Keeping the pipeline organized into separate functions makes it easier to mainta
 
 The pipeline was successfully executed, and the API returned 10 location records for the selected search keyword.
 
-<swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true">
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_6.png" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-  <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_7.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-</swiper-container>
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid path="assets/img/etl_pipeline/img_7.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+    </div>
+</div>
 
 The execution log confirmed that all three ETL stages completed successfully:
 
