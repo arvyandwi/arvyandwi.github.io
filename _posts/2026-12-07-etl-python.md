@@ -38,8 +38,42 @@ For this project, I used the <a href="https://open-meteo.com/en/docs/geocoding-a
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_2.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_3.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
     <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_4.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
-    <swiper-slide>{% include figure.liquid loading="eager" path="assets/img/etl_pipeline/img_5.jpg" class="img-fluid rounded z-depth-1" %}</swiper-slide>
 </swiper-container>
+
+The Expected JSON output should look like:
+```json
+{
+    "results": [
+        {
+            "id": 5128581,
+            "name": "New York",
+            "latitude": 40.71427,
+            "longitude": -74.00597,
+            "elevation": 10,
+            "feature_code": "PPL",
+            "country_code": "US",
+            "admin1_id": 5128638,
+            "timezone": "America/New_York",
+            "population": 8804190,
+            "postcodes": [
+                "10001",
+                "10002",
+                "10003",
+                "10004",
+                "10005",
+                ...
+            ],
+            "country_id": 6252001,
+            "country": "United States",
+            "admin1": "New York"
+        },
+        {
+            ...
+        }
+    ],
+    "generationtime_ms": 0.36370754
+}
+```
 
 The API allows users to search for geographical locations using a location `name`. It returns information such as:
 
@@ -476,10 +510,10 @@ The pipeline was successfully executed, and the API returned 10 location records
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/etl_pipeline/img_5.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/etl_pipeline/img_7.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
+        {% include figure.liquid path="assets/img/etl_pipeline/img_6.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
     </div>
 </div>
 
