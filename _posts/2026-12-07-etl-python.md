@@ -5,9 +5,10 @@ date: 2026-12-07 11:00:00 +0700
 description: From extracting location data to storing clean and structured records in PostgreSQL
 tags: [ETL, Python, API, Database, PostgreSQL]
 categories: [Data Engineer]
-giscus_comments: true
 toc:
   sidebar: left
+images:
+  slider: true
 ---
 
 From extracting location data to storing clean and structured records in PostgreSQL.
@@ -500,6 +501,23 @@ A few things I learned along the way:
 - **Error Handling**: Managing API errors, database connections, and exceptions during pipeline execution.
 
 More importantly, I learned that building a data pipeline isn't only about moving data from one place to another. It's also about making sure the data is structured, consistent, and ready to be used.
+
+## Explore the Source Code
+
+The source code and implementation details are available as follows:
+
+{::nomarkdown}
+{% assign jupyter_path = "assets/jupyter/etl_open_meteo_geocoding.ipynb" | relative_url %}
+{% capture notebook_exists %}{% file_exists assets/jupyter/etl_open_meteo_geocoding.ipynb %}{% endcapture %}
+{% if notebook_exists == "true" %}
+{% jupyter_notebook jupyter_path %}
+{% else %}
+
+<p>Sorry, the notebook you are looking for does not exist.</p>
+{% endif %}
+{:/nomarkdown}
+
+Feel free modify the variables and configurations such as `DB_CONFIG`, `TABLE_NAME`, `API_URL`, `API_PARAMS`, etc. to your liking. The goal of this project is to demonstrate an end-to-end ETL pipeline using Python, API endpoint and a database connection (in my case, I'm using Docker and PostgreSQL).
 
 ## Conclusion
 
