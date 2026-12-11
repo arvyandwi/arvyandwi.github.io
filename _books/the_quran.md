@@ -7,8 +7,8 @@ olid: OL22861490M # use Open Library ID to fetch cover (if no `cover` is provide
 isbn: 9780199535958 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: religion islam non-fiction classics spirituality theology 
 buy_link: https://www.gramedia.com/products/the-quran
-date: 2027-01-01
-started: 2027-01-01
+date: 2026-12-01
+started: 2026-12-01
 finished:
 released: 2010
 stars: 4
