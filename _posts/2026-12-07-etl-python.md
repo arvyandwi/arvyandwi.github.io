@@ -564,7 +564,7 @@ The source code and implementation details are available as follows:
 {% endif %}
 {:/nomarkdown}
 
-Feel free modify the variables and configurations such as `DB_CONFIG`, `TABLE_NAME`, `API_URL`, `API_PARAMS`, etc. to your liking. The goal of this project is to demonstrate an end-to-end ETL pipeline using Python, API endpoint and a database connection (in my case, I'm using Docker and PostgreSQL).
+Feel free to modify the variables and configurations such as `DB_CONFIG`, `TABLE_NAME`, `API_URL`, `API_PARAMS`, etc. to your liking. The goal of this project is to demonstrate an end-to-end ETL pipeline using Python, API endpoint and a database connection (in my case, I'm using Docker and PostgreSQL).
 
 ## Conclusion
 
