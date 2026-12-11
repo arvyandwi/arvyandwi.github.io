@@ -7,7 +7,7 @@ olid: OL28478410M # use Open Library ID to fetch cover (if no `cover` is provide
 isbn: 9780520272927 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: history travel non-fiction biography islam medieval
 buy_link: https://www.periplus.com/p/9780520272927
-date: 
+date: 2027-01-01
 started: 
 finished:
 released: 2012
