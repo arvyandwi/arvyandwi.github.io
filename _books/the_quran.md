@@ -1,7 +1,7 @@
 ---
 layout: book-review
 title: The Qur'an: A New Translation
-author: Muhammad A.S. Abdel Haleem
+author: Muhammad AS Abdel Haleem
 cover: assets/img/book_covers/the_quran.jpg
 olid: OL22861490M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: 9780199535958 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
