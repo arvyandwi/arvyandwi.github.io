@@ -8,10 +8,10 @@ isbn: 9780199535958 # use ISBN to fetch cover (if no `olid` is provided, dashes 
 categories: religion islam non-fiction classics spirituality theology 
 buy_link: https://www.gramedia.com/products/the-quran
 date: 2027-01-01
-started: 
+started: 2027-01-01
 finished:
 released: 2010
-stars: 
+stars: 4
 status: Interested
 ---
 

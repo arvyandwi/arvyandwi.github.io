@@ -8,10 +8,10 @@ isbn: 9780520272927 # use ISBN to fetch cover (if no `olid` is provided, dashes 
 categories: history travel non-fiction biography islam medieval
 buy_link: https://www.periplus.com/p/9780520272927
 date: 2027-01-01
-started: 
+started: 2027-01-01
 finished:
 released: 2012
-stars: 
+stars: 4
 status: Interested
 ---
 
