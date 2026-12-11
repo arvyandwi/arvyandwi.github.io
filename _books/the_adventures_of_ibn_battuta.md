@@ -1,6 +1,6 @@
 ---
 layout: book-review
-title: The Adventures of Ibn Battuta: A Muslim Traveler of the Fourteenth Century
+title: "The Adventures of Ibn Battuta: A Muslim Traveler of the Fourteenth Century"
 author: Ross Edmunds Dunn
 cover: assets/img/book_covers/the_adventures_of_ibn_battuta.jpg
 olid: OL28478410M # use Open Library ID to fetch cover (if no `cover` is provided)
@@ -11,7 +11,7 @@ date: 2026-12-01
 started: 2026-12-01
 finished:
 released: 2012
-stars: 
+stars: 4
 status: Reading
 ---
 

@@ -6,12 +6,12 @@ cover: assets/img/book_covers/a_midsummers_equation.jpg
 olid: OL62085460M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: 9786020674858 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
 categories: mystery fiction japan crime literature thriller detective
-buy_link: https://www.gramedia.com/products/rumus-kebenaran-musim-panas-a-midsummers-equation-manatsu-no-hoteishiki
+buy_link: https://ebooks.gramedia.com/id/buku/rumus-kebenaran-musim-panas-a-midsummer-s-equation
 date: 2026-11-01
-started: 
+started: 2026-11-9
 finished:
 released: 2011
-stars: 
+stars: 4
 status: Reading
 ---
 
