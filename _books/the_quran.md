@@ -12,7 +12,7 @@ started: 2026-12-01
 finished:
 released: 2010
 stars: 4
-status: Reading
+status: Interested
 ---
 
 One of the most influential books in the history of literature, recognized as the greatest literary masterpiece in Arabic, the Qur'an is the supreme authority and living source of all Islamic teaching, the sacred text that sets out the creed, rituals, ethics, and laws of Islam. Yet despite the growing interest in Islamic teachings and culture, there has never been a truly satisfactory English translation of the Qur'an, until now.
