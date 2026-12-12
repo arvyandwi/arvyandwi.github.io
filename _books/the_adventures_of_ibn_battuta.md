@@ -1,7 +1,7 @@
 ---
 layout: book-review
 title: "The Adventures of Ibn Battuta: A Muslim Traveler of the Fourteenth Century"
-author: Ross Edmunds Dunn
+author: "Ross E. Dunn"
 cover: assets/img/book_covers/the_adventures_of_ibn_battuta.jpg
 olid: OL28478410M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: 9780520272927 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
