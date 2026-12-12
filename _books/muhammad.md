@@ -10,7 +10,7 @@ buy_link: https://www.periplus.com/p/9781594771538
 date: 2026-12-01
 started: 2026-12-01
 finished:
-released: 2016
+released: 2006
 stars: 4.5
 status: Interested
 ---

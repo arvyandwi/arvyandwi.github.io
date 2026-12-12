@@ -5,7 +5,7 @@ author: "Muhammad A.S. Abdel Haleem"
 cover: assets/img/book_covers/the_quran.jpg
 olid: OL22861490M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: 9780199535958 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
-categories: religion islam non-fiction classics spirituality theology 
+categories: [Religion, Islam, Nonfiction, Classics, Spirituality, Theology]
 buy_link: https://www.gramedia.com/products/the-quran
 date: 2026-12-01
 started: 2026-12-01

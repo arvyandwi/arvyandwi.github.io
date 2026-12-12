@@ -5,7 +5,7 @@ author: "Ross E. Dunn"
 cover: assets/img/book_covers/the_adventures_of_ibn_battuta.jpg
 olid: OL28478410M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: 9780520272927 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
-categories: history travel non-fiction biography islam medieval
+categories: [History, Travel, Nonfiction, Biography, Islam, Medieval]
 buy_link: https://www.periplus.com/p/9780520272927
 date: 2026-12-01
 started: 2026-12-01

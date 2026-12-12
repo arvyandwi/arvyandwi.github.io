@@ -5,7 +5,7 @@ author: Ray Bradbury
 cover: assets/img/book_covers/fahrenheit_451.jpg
 olid: OL53780160M # use Open Library ID to fetch cover (if no `cover` is provided)
 isbn: 9781451673319 # use ISBN to fetch cover (if no `olid` is provided, dashes are optional)
-categories: classics fiction science-fiction dystopia literature novels fantasy
+categories: [Classics, Fiction, Sci-fi, Dystopia, Literature, Novels, Fantasy]
 buy_link: https://www.goodreads.com/book/show/28502000
 date: 2026-11-01
 started: 2026-11-01
