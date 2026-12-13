@@ -1,6 +1,6 @@
 ---
 layout: book-review
-title: Shahnameh: The Persian Book of Kings
+title: "Shahnameh: The Persian Book of Kings"
 author: Abolqasem Ferdowsi
 cover: assets/img/book_covers/shahnameh.jpg
 olid: OL29283693M # use Open Library ID to fetch cover (if no `cover` is provided)
